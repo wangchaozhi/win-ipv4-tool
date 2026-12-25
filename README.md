@@ -4,6 +4,10 @@
 
 # win-ipv4-tool
 
+<p align="center">
+  <img src="docs/cover.png" alt="win-ipv4-tool cover" width="800" />
+</p>
+
 **轻量级 Windows 桌面工具，快速切换网卡 IPv4 地址、网关与 DNS 配置**
 
 [![Release](https://img.shields.io/github/v/release/wangchaozhi/win-ipv4-tool?color=007aff&label=Release)](https://github.com/wangchaozhi/win-ipv4-tool/releases)
